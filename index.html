@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Cloudlaunch</title>
+	<link rel="stylesheet" href="style.css">
+
+</head>
+<body>
+
+
+	<nav>
+<ul class="menu">
+
+	<li onclick=hideMenu> <a href=""><svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#434343"><path d="m249-207-42-42 231-231-231-231 42-42 231 231 231-231 42 42-231 231 231 231-42 42-231-231-231 231Z"/></svg> </a></li>
+	<li> <a href="">Home</a></li>
+	<li> <a href="">Program </a></li>
+	<li> <a href="">About Us</a></li>
+	<li> <a href="">Contact </a></li>
+	<li> <a href="#Login.html">Login/Sign up </a></li>
+	
+
+</ul>
+<ul>
+
+	<li> <a href="">Cloudlaunch</a></li>
+	<li  class="hideOnMobile"> <a href="">Home</a></li>
+	<li  class="hideOnMobile"> <a href="">Program </a></li>
+	<li  class="hideOnMobile"> <a href="">About Us</a></li>
+	<li  class="hideOnMobile"> <a href="">Contact </a></li>
+	<li  class="hideOnMobile"> <a href="#Login.html">Login/Sign up </a></li>
+	<li onclick=showMenu()> <a href=""> <svg xmlns="http://www.w3.org/2000/svg" height="24px" viewBox="0 -960 960 960" width="24px" fill="#434343"><path d="M120-240v-60h720v60H120Zm0-210v-60h720v60H120Zm0-210v-60h720v60H120Z"/></svg></a></li>
+
+</ul>
+</nav>
+
+<header class="Main-header">
+        <h1> WELCOME TO Cloudlaunch</h1>
+        <p class="animate"> Cloudlaunch is a leading educational provider dedicated to bridging the knowledge gap in Nigeria and globally. With a focus on sourcing innovative solutions and building capacity, we have proudly graduated over 5,000 students. Our mission is to empower individuals with the skills 
+            and knowledge needed for success in today's dynamic world.</p>
+    </header>
+	
+
+ <script>
+	function showMenu() {
+		const menu = document.querySelector('.menu');
+		menu.style.display = 'flex'
+	}
+	function hideMenu() {
+		const menu = document.querySelector('.menu');
+		menu.style.display = 'none'
+	}
+</script>
+
+	
+</body>
+</html>
